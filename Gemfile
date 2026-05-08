@@ -26,7 +26,7 @@ gem "sidekiq", "~> 8.0"
 gem "view_component", "~> 3.23"
 gem "kaminari", "~> 1.2"
 
-gem "devise", "~> 4.9.4"
+gem "devise", "~> 5.0.4"
 gem "activerecord-session_store"
 
 group :development, :test do
